@@ -1,2 +1,31 @@
 #include "resource.h"
+#include <winver.h>
 IDI_APP_ICON ICON "UEFIReboot.ico"
+IDR_APP_LOGO RCDATA "UEFIReboot.png"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 0,0,2,0
+ PRODUCTVERSION 0,0,2,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041104B0"
+        BEGIN
+            VALUE "FileDescription", "UEFI Reboot\0"
+            VALUE "FileVersion", "0.0.2\0"
+            VALUE "InternalName", "UEFIReboot\0"
+            VALUE "OriginalFilename", "UEFIReboot.exe\0"
+            VALUE "ProductName", "UEFI Reboot\0"
+            VALUE "ProductVersion", "0.0.2\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0411, 1200
+    END
+END

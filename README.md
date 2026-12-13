@@ -1,6 +1,8 @@
 # UEFI Reboot
 
-Windows から UEFI ファームウェア設定画面へ再起動する小型ユーティリティです。
+バージョン: **0.0.2**
+
+Windows から UEFI ファームウェア設定画面へ再起動する小型ユーティリティです。明るいブルー基調のカード型 UI と、大きな再起動ボタンを採用しています。
 
 ## ビルド環境
 
@@ -65,3 +67,4 @@ shutdown.exe /r /fw /t 0
 - `resource.h`: リソース ID
 - `UEFIReboot.ico`: アプリケーションアイコン
 - `README.md`: この説明書
+\n\n## アイコン画像について\n\nアプリ内ロゴは `UEFIReboot.png` を RCDATA リソースとして実行ファイルに埋め込み、GDI+ で描画します。実行時に外部 PNG ファイルは必要ありません。タイトルバー等の Windows アイコンには同じ画像から生成した `UEFIReboot.ico` を使用します。\n

@@ -47,6 +47,7 @@
     <OutDir>$(ProjectDir)$(Configuration)\</OutDir>
     <IntDir>$(ProjectDir)$(Configuration)\obj\</IntDir>
     <TargetName>UEFIReboot</TargetName>
+    <Version>0.0.2</Version>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
@@ -92,6 +93,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="UEFIReboot.ico" />
+    <None Include="UEFIReboot.png" />
     <None Include="README.md" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
