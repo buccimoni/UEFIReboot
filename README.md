@@ -66,5 +66,9 @@ shutdown.exe /r /fw /t 0
 - `UEFIReboot.rc`: アイコンリソース定義
 - `resource.h`: リソース ID
 - `UEFIReboot.ico`: アプリケーションアイコン
+- `UEFIReboot.png`: アプリ内ロゴ画像
 - `README.md`: この説明書
-\n\n## アイコン画像について\n\nアプリ内ロゴは `UEFIReboot.png` を RCDATA リソースとして実行ファイルに埋め込み、GDI+ で描画します。実行時に外部 PNG ファイルは必要ありません。タイトルバー等の Windows アイコンには同じ画像から生成した `UEFIReboot.ico` を使用します。\n
+
+## アイコン画像について
+
+アプリ内ロゴは `UEFIReboot.png` を RCDATA リソースとして実行ファイルに埋め込み、GDI+ で描画します。実行時に外部 PNG ファイルは必要ありません。タイトルバーなどの Windows アイコンには `UEFIReboot.ico` を使用します。
